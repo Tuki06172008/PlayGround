@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <title>COIN DEPTHS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game" aria-label="コインプッシャーゲーム"></canvas>
+
+  <div id="hud">
+    <div class="brand"><span>COIN</span> DEPTHS</div>
+    <div class="stats">
+      <div class="stat"><small>COINS</small><strong id="coins">12</strong></div>
+      <div class="stat"><small>GOLD</small><strong id="gold">0</strong></div>
+      <div class="stat"><small>DEPTH</small><strong id="stage">1</strong></div>
+    </div>
+  </div>
+
+  <div id="goal"><div class="goalTrack"><div id="goalFill"></div></div><span id="goalText">目標 18G</span></div>
+
+  <div id="dropHint"><span>タップしてコインを投入</span><div id="aimLine"></div></div>
+  <button id="dropBtn" aria-label="コインを投入">投入</button>
+  <button id="soundBtn" aria-label="サウンド切替">♪</button>
+
+  <div id="toast"></div>
+  <div id="modal" class="hidden">
+    <div class="modalCard">
+      <p id="modalEyebrow">階層クリア</p>
+      <h1 id="modalTitle">報酬を選ぶ</h1>
+      <div id="cards"></div>
+    </div>
+  </div>
+
+  <div id="intro">
+    <div class="introMark">Ｃ</div>
+    <h1>COIN <em>DEPTHS</em></h1>
+    <p>コインを押し、深淵へ落とせ</p>
+    <button id="startBtn">潜る</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
